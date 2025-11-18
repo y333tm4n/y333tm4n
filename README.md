@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Piolo Justin Cabigao</h1>
-<h3 align="center">Computer Engineering Student | AI/ML Enthusiast | Cloud & IoT Developer</h3>
+<h3 align="center">Computer Engineer | AI/ML Enthusiast | Cloud & IoT Developer</h3>
 
 <p align="center">Building data-driven and AI-powered solutions for real-world impact.</p>
 
