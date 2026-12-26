@@ -66,8 +66,6 @@ Building reliable, scalable, and observable cloud-native systems. Exploring the 
 ### 📫 Connect With Me
 
 - [LinkedIn](https://linkedin.com/in/realpjcabigao)
-- [Kaggle](https://kaggle.com/realpjcabigao)
-- [Facebook](https://fb.com/realpjcabigao)
 
 ---
 
