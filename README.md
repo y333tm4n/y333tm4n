@@ -63,14 +63,6 @@ Building reliable, scalable, and observable cloud-native systems. Exploring the 
 - AWS Certified Cloud Practitioner
 - AWS Certified AI Practitioner
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=realpjcabigao&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=realpjcabigao&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ### 📫 Connect With Me
 
 - [LinkedIn](https://linkedin.com/in/realpjcabigao)
